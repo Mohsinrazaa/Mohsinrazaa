@@ -12,8 +12,6 @@
 
 ## 🚀 About Me
 
-# Hi, I'm Mohsin Raza 👋
-
 I'm a **Full Stack AI/ML Engineer** with 5+ years of experience building software solutions, intelligent systems, and production-ready AI applications.
 
 My work focuses on **Python, Backend Engineering, Generative AI, and Agentic AI**. I enjoy turning complex problems into practical solutions, from architecting scalable APIs and integrating LLMs to building RAG pipelines and intelligent agent workflows.
