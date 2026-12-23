@@ -12,13 +12,58 @@
 
 ## 🚀 About Me
 
-I'm a passionate **Software Engineer** with relentless curiosity and a deep love for crafting clean, purposeful code. Since writing my first Python script, I've been captivated by how code can shape the world — solving complex problems, optimizing systems, and creating smarter, more intuitive technology. 🌍✨
+# Hi, I'm Mohsin Raza 👋
 
-To me, software development is both a science and an art — a space where logic meets creativity. Whether it's building intelligent systems using **LLMs** and **RAG**, architecting scalable APIs, or experimenting with **LangChain** and **Pinecone** for semantic search, I bring precision and innovation to everything I build.
+I'm a **Full Stack AI/ML Engineer** with 5+ years of experience building software solutions, intelligent systems, and production-ready AI applications.
 
-🔐 On the systems side, I've worked with **Keycloak**, **Azure AD**, and **AWS Cognito** for secure authentication, and implemented **Google Cloud Build (GCB)** for streamlined CI/CD in cloud-native applications.
+My work focuses on **Python, Backend Engineering, Generative AI, and Agentic AI**. I enjoy turning complex problems into practical solutions, from architecting scalable APIs and integrating LLMs to building RAG pipelines and intelligent agent workflows.
 
-🎵 **Fun Fact**: I'm also a pianist and part of the band _Collidoscope_ — I recently built our band's website from scratch. To me, tech and music are both structured, expressive, and endlessly creative.
+### Tech Stack
+
+- **Languages:** Python, JavaScript, TypeScript
+- **Backend:** FastAPI, Flask, Django, REST APIs
+- **AI/ML:** LLMs, RAG, NLP, Embeddings, Semantic Search
+- **Agentic AI:** LangChain, LangGraph, CrewAI, AutoGen
+- **Vector Databases:** Pinecone, Qdrant, pgvector
+- **Frontend:** React, Vue.js
+- **Cloud & DevOps:** Azure, AWS, Docker, Kubernetes
+- **AI Integration:** OpenAI, Claude, Ollama, vLLM, RAG pipeline
+
+### Featured Projects
+
+**1. BookKeepa – Agentic AI Accounting Assistant**
+
+- Developed an agentic accounting assistant using LangGraph and GPT-6-luna.
+- Integrated Pinecone-based RAG for contextual information retrieval.
+- Built FastAPI endpoints and multi-step intent-processing workflows.
+
+**2. Enterprise HR AI Analytics**
+
+- Developed an AI-powered HR survey analysis solution using Laravel and FastAPI.
+- Implemented LangGraph workflows for category mapping, retrieval, and question generation.
+- Integrated embeddings, semantic similarity, and LLM-based classification across 17 HR dimensions.
+
+**3. AI Audio Transcription & Role Clarification**
+
+- Built a FastAPI-based audio transcription and processing backend.
+- Integrated Whisper-based transcription and structured report generation.
+- Designed LangGraph workflows for information extraction, evidence validation, and standard-position comparison.
+
+### Engineering Focus
+
+Building practical AI applications with an emphasis on:
+
+- Reliable LLM and API integrations.
+- RAG architecture and retrieval quality.
+- Agentic workflows and orchestration.
+- LLM cost optimization and latency.
+- Maintainable backend architecture and deployment.
+
+### Beyond Code 🎹
+
+I'm also a pianist and a member of **Collidoscope**. I built our band's website, bringing together my interests in software engineering, music, and creative problem-solving.
+
+**Always learning, building, and solving meaningful engineering problems.**
 
 <br clear="right"/>
 
