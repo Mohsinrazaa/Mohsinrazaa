@@ -2,7 +2,7 @@
 
 # <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="30px"> Hi, I'm Mohsin Raza
 
-### <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> Software Engineer | AI & LLM Enthusiast | Kaggle Competitor
+### <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> Software Engineer | Full Stack AI/ML Engineer | Agentic AI | Generative AI | Enterprise AI Solutions
 
 <p align="center"> <a href="https://mohsin-raza.vercel.app/"> <img src="https://img.shields.io/badge/🌐_Portfolio-FF6B6B?style=for-the-badge&logoColor=white" alt="Portfolio"/> </a> <a href="https://github.com/Mohsinrazaa"> <img src="https://img.shields.io/badge/💻_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> </a> <a href="https://www.linkedin.com/in/mohsin-raza-46b5a6134"> <img src="https://img.shields.io/badge/🔗_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a> </p> </div> <div align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&width=440&lines=Welcome+to+my+GitHub+Profile!;Software+Engineer+%26+AI+Enthusiast;Building+the+Future+with+Code;Always+Learning+New+Technologies" alt="Typing SVG" /> </div>
 
